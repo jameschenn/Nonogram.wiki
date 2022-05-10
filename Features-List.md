@@ -25,7 +25,8 @@
 # Bonus Features
 
 ## Search
-* Users can filter out images through their search results.
+* Users can search for images through their search results.
+* Users can search for users through their username
 
 ## Direct Messaging
 * A logged-in user can create a room to chat with another user.
