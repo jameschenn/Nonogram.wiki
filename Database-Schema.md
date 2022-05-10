@@ -1,4 +1,4 @@
-![Nonogram](https://user-images.githubusercontent.com/73676915/167506317-166e093b-a97f-4f89-8f77-4d3cdfb27273.png)
+![Nonogram with chat](https://user-images.githubusercontent.com/73676915/167712469-80ee594c-59cb-42e3-b480-e48a74c7df17.png)
 
 ### `Users`
 | Column Name  | Column Type | Constraints |
@@ -53,3 +53,29 @@
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
 
+### `Chatrooms`
+| Column Name  | Column Type | Constraints |
+| ------------- | ------------- | ------------- |
+| id  | integer  | primary key, not null |
+| name  | string  |  |
+| created_at  | datetime  | not null |
+| updated_at  | datetime  | not null |
+
+### `Dms`
+| Column Name  | Column Type | Constraints |
+| ------------- | ------------- | ------------- |
+| id  | integer  | primary key, not null |
+| chatroomId  | integer  | not null  |
+| userId  | integer  | not null  |
+| message  | string  | not null  |
+| created_at  | datetime  | not null |
+| updated_at  | datetime  | not null |
+
+### `UsersJoin`
+| Column Name  | Column Type | Constraints |
+| ------------- | ------------- | ------------- |
+| id  | integer  | primary key, not null |
+| userId  | integer  | not null  |
+| chatroomId  | integer  | not null  |
+| created_at  | datetime  | not null |
+| updated_at  | datetime  | not null |
