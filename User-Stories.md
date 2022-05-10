@@ -50,5 +50,9 @@ As a logged-in user...
 
 ## Direct Messaging
 
-# COMING SOON 
+As a logged-in user...
+
+* C: I want to be able to create new chatrooms, and chat with other user.
+* R: I want to be able to read my conversation between two users.
+* D: I want to be able to delete a chatroom when I am done chatting.
 
