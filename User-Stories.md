@@ -4,7 +4,6 @@
 * C: As a new user, I would like to be able to sign up for an account so I can start sharing images on this platform.
 * R: As a logged-in user, I want to be able to see images from other users as well as my own.
 * U: As a logged-in user, I want to be able to update my information (for example: I wanted to change my username).
-* D: As a logged-in user, I want to be able to delete my account because I don't want to be on this platform anymore.
 
 ## Images
 
